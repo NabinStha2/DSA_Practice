@@ -6,8 +6,7 @@ import java.util.List;
 
 class ThreeSum {
     public static void main(String[] args) {
-        int[] nums = {-1, 0, 1, 2, -1, -4};
-        List<List<Integer>> result = threeSum(nums);
+        int[] nums = {-1, 0, 1, 2, -1, -4}; List<List<Integer>> result = threeSum(nums);
         System.out.println(result);
     }
 
@@ -15,7 +14,7 @@ class ThreeSum {
         List<List<Integer>> res = new ArrayList<>();
 
         Arrays.sort(nums); // n log(n)
-        for (int i = 0; i < nums.length - 2; i++) {
+        for (int i = 0; i < nums.length - 2; i++) { // O(n^2)
             if (i > 0 && nums[i - 1] == nums[i]) {
                 continue;
             }
